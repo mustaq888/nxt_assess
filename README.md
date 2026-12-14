@@ -1,3 +1,13 @@
+# Nxt Assess — React Course Project
+
+React 17 coursework assessment app using React Router and Create React App. The original assignment instructions below describe the required features, not a verified claim that every feature is implemented. The external test API may require course credentials.
+
+- [Vercel demo](https://nxt-assess-mu.vercel.app)
+- Run: `npm ci` then `npm start`
+- Build: `npm run build`
+
+## Original course instructions
+
 In this project let's build an **Nxt Assess App** by applying the concepts we have learned till now. This project allows you to practice the concepts and techniques learned till React Course and apply them in a concrete project.
 
 You will demonstrate your skills by creating an app that will fetch data from an internal server using a component, displaying that data, routing concepts, authentication and authorization, and adding responsiveness to the website
